@@ -111,7 +111,7 @@ Nhóm bạn học lớp BANXOAY gồm 5 người lớn, 2 trẻ em (8 tuổi và
 
 
 </yeu_cau_bao_gia>
-Bạn hãy suy luận từng bước tuần tự  tiền người lớn → tiền trẻ em → tiền vé → giảm giá nhóm → phụ thu → tổng tiền và lưu ý mỗi bước phải ghi phép tính
+Bạn hãy suy luận từng bước tuần tự  tiền người lớn → tiền trẻ em → tiền học → giảm giá nhóm → phí nung và giao → tổng tiền và lưu ý mỗi bước phải ghi phép tính
 dòng cuối có dạng [RESULT: <tổng tiền> đồng]
 ```
 
@@ -147,9 +147,9 @@ CHÍNH SÁCH ĐỀN BÙ CỦA ĐẤT VIỆT WORKSHOP
 
 ### b) Hai điều cần kiểm tra ở JSON đầu ra của Trạm 1
 
-1. (Viết câu trả lời vào đây – xoá dòng này)
+1. Đã trả về đúng định dạng JSON chưa
 
-2.
+2. Đã đủ 4 trường chưa
 
 ### c) Câu lệnh viết tiếp
 
